@@ -1,13 +1,15 @@
 
 ![image](https://github.com/BHQTECH/Novels/assets/171660922/ce0ccfcc-aa88-47dd-840c-65b780b2aa9e)
 
+# About
+
 **Even After Death || Olivia Fordham And Ethan Miller || Lilting Champ:** Although Ethan Miller’s three years of marriage to Olivia Fordham were wonderful, they pale in comparison to the ten years he spent with his first love, Marina Carlton.
 
 While Marina is at her children’s doctor’s appointment on the day of her stomach cancer diagnosis, Ethan just so happens to be accompanying her. With the divorce agreement in hand, she departs without a hitch. But this provokes vengeance that is even fiercer. It appears that Ethan’s sole motivation for marrying Olivia was to get revenge for his sister’s mistreatment.
 
 Even though Olivia is ill, he takes her chin and says in a cold, calculated manner, “This is what your family owes me.” She is now alone and hopeless. After a car accident puts her father into a coma, she feels like she has nothing left to fight for. So she just jumps off a skyscraper. “The life my family owes will now be repaid.” Ethan, who is always composed, becomes visibly agitated and begs Olivia to return as if he’s going crazy…
 
-Visit Complete Chapter List:
+# # Visit Complete Chapter List:
 [Complete Chapters](https://www.bhqtech.com/category/even-after-death-by-lilting-champ/)
 
 # FAQs
